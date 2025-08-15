@@ -1,0 +1,181 @@
+{
+  "groups": [
+    {
+      "name": "prometheus",
+      "type": "com.lzh.prometheus.properties.PromethreusNoticeProperties",
+      "sourceType": "com.lzh.prometheus.properties.PromethreusNoticeProperties"
+    },
+    {
+      "name": "prometheus.dingding",
+      "type": "com.lzh.prometheus.properties.notice.DingDingNoticeProperty",
+      "sourceType": "com.lzh.prometheus.properties.notice.DingDingNoticeProperty"
+    },
+    {
+      "name": "prometheus.email",
+      "type": "com.lzh.prometheus.properties.notice.EmailNoticeProperty",
+      "sourceType": "com.lzh.prometheus.properties.notice.EmailNoticeProperty"
+    },
+    {
+      "name": "prometheus.exceptionnotice",
+      "type": "com.lzh.prometheus.properties.exception.ExceptionNoticeProperties",
+      "sourceType": "com.lzh.prometheus.properties.exception.ExceptionNoticeProperties"
+    },
+    {
+      "name": "prometheus.exceptionnotice.strategy",
+      "type": "com.lzh.prometheus.properties.exception.ExceptionNoticeFrequencyStrategy",
+      "sourceType": "com.lzh.prometheus.properties.exception.ExceptionNoticeFrequencyStrategy"
+    }
+  ],
+  "properties": [
+    {
+      "name": "prometheus.dingding.access-token",
+      "type": "java.lang.String",
+      "description": "钉钉机器人的accessToken",
+      "sourceType": "com.lzh.prometheus.properties.notice.DingDingNoticeProperty"
+    },
+    {
+      "name": "prometheus.dingding.dingding-text-type",
+      "type": "com.lzh.prometheus.properties.enums.DingdingTextTypeEnum",
+      "sourceType": "com.lzh.prometheus.properties.notice.DingDingNoticeProperty"
+    },
+    {
+      "name": "prometheus.dingding.enable-signature-check",
+      "type": "java.lang.Boolean",
+      "description": "是否开启验签",
+      "sourceType": "com.lzh.prometheus.properties.notice.DingDingNoticeProperty",
+      "defaultValue": false
+    },
+    {
+      "name": "prometheus.dingding.enabled",
+      "type": "java.lang.Boolean",
+      "description": "是否开启钉钉通知",
+      "sourceType": "com.lzh.prometheus.properties.notice.DingDingNoticeProperty",
+      "defaultValue": false
+    },
+    {
+      "name": "prometheus.dingding.phone-num",
+      "type": "java.lang.String[]",
+      "description": "电话信息",
+      "sourceType": "com.lzh.prometheus.properties.notice.DingDingNoticeProperty"
+    },
+    {
+      "name": "prometheus.dingding.sign-secret",
+      "type": "java.lang.String",
+      "description": "验签秘钥",
+      "sourceType": "com.lzh.prometheus.properties.notice.DingDingNoticeProperty"
+    },
+    {
+      "name": "prometheus.email.bcc",
+      "type": "java.lang.String[]",
+      "description": "密抄送",
+      "sourceType": "com.lzh.prometheus.properties.notice.EmailNoticeProperty"
+    },
+    {
+      "name": "prometheus.email.cc",
+      "type": "java.lang.String[]",
+      "description": "抄送",
+      "sourceType": "com.lzh.prometheus.properties.notice.EmailNoticeProperty"
+    },
+    {
+      "name": "prometheus.email.email-text-type",
+      "type": "com.lzh.prometheus.properties.enums.EmailTextTypeEnum",
+      "sourceType": "com.lzh.prometheus.properties.notice.EmailNoticeProperty"
+    },
+    {
+      "name": "prometheus.email.enabled",
+      "type": "java.lang.Boolean",
+      "description": "是否开启邮件通知",
+      "sourceType": "com.lzh.prometheus.properties.notice.EmailNoticeProperty",
+      "defaultValue": false
+    },
+    {
+      "name": "prometheus.email.to",
+      "type": "java.lang.String[]",
+      "description": "收件人",
+      "sourceType": "com.lzh.prometheus.properties.notice.EmailNoticeProperty"
+    },
+    {
+      "name": "prometheus.enabled",
+      "type": "java.lang.Boolean",
+      "description": "是否开启异常通知",
+      "sourceType": "com.lzh.prometheus.properties.PromethreusNoticeProperties",
+      "defaultValue": false
+    },
+    {
+      "name": "prometheus.exceptionnotice.enable-async",
+      "type": "java.lang.Boolean",
+      "description": "是否开启异步通知",
+      "sourceType": "com.lzh.prometheus.properties.exception.ExceptionNoticeProperties",
+      "defaultValue": false
+    },
+    {
+      "name": "prometheus.exceptionnotice.enabled",
+      "type": "java.lang.Boolean",
+      "description": "是否开启异常通知",
+      "sourceType": "com.lzh.prometheus.properties.exception.ExceptionNoticeProperties",
+      "defaultValue": false
+    },
+    {
+      "name": "prometheus.exceptionnotice.exclude-exceptions",
+      "type": "java.util.List<java.lang.Class<? extends java.lang.Exception>>",
+      "description": "排除的需要统计的异常",
+      "sourceType": "com.lzh.prometheus.properties.exception.ExceptionNoticeProperties"
+    },
+    {
+      "name": "prometheus.exceptionnotice.include-header-name",
+      "type": "java.util.List<java.lang.String>",
+      "description": "当listenType为MVC时，处理请求异常通知时需要的header名称信息",
+      "sourceType": "com.lzh.prometheus.properties.exception.ExceptionNoticeProperties"
+    },
+    {
+      "name": "prometheus.exceptionnotice.included-trace-package",
+      "type": "java.lang.String",
+      "description": "追踪信息的包含的包名",
+      "sourceType": "com.lzh.prometheus.properties.exception.ExceptionNoticeProperties"
+    },
+    {
+      "name": "prometheus.exceptionnotice.listen-type",
+      "type": "com.lzh.prometheus.properties.enums.ListenTypeEnum",
+      "sourceType": "com.lzh.prometheus.properties.exception.ExceptionNoticeProperties"
+    },
+    {
+      "name": "prometheus.exceptionnotice.strategy.enabled",
+      "type": "java.lang.Boolean",
+      "description": "是否开启异常通知策略",
+      "sourceType": "com.lzh.prometheus.properties.exception.ExceptionNoticeFrequencyStrategy",
+      "defaultValue": false
+    },
+    {
+      "name": "prometheus.exceptionnotice.strategy.frequency-type",
+      "type": "com.lzh.prometheus.properties.enums.NoticeFrequencyTypeEnum",
+      "description": "通知频率类型：按时间或按次数",
+      "sourceType": "com.lzh.prometheus.properties.exception.ExceptionNoticeFrequencyStrategy"
+    },
+    {
+      "name": "prometheus.exceptionnotice.strategy.notice-show-count",
+      "type": "java.lang.Long",
+      "description": "此次出现相同异常时，与上次通知的出现次数作对比，假如超过此设定的值，则再次通知",
+      "sourceType": "com.lzh.prometheus.properties.exception.ExceptionNoticeFrequencyStrategy",
+      "defaultValue": 100
+    },
+    {
+      "name": "prometheus.exceptionnotice.strategy.notice-time-interval",
+      "type": "java.time.Duration",
+      "description": "此次出现相同的异常时，与上次通知的时间做对比，假如超过此设定的值，则再次通知",
+      "sourceType": "com.lzh.prometheus.properties.exception.ExceptionNoticeFrequencyStrategy",
+      "defaultValue": "8h"
+    },
+    {
+      "name": "prometheus.project-enviroment",
+      "type": "com.lzh.prometheus.properties.enums.ProjectEnviromentEnum",
+      "sourceType": "com.lzh.prometheus.properties.PromethreusNoticeProperties"
+    },
+    {
+      "name": "prometheus.project-name",
+      "type": "java.lang.String",
+      "description": "异常工程名",
+      "sourceType": "com.lzh.prometheus.properties.PromethreusNoticeProperties"
+    }
+  ],
+  "hints": []
+}

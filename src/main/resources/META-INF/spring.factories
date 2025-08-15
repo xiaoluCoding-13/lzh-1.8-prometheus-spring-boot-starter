@@ -1,0 +1,11 @@
+org.springframework.boot.autoconfigure.EnableAutoConfiguration=\
+com.lzh.prometheus.config.PromethuesConfig,\
+com.lzh.prometheus.config.PromethuesDingDingNoticeConfig,\
+com.lzh.prometheus.config.PromethuesEmailNoticeConfig,\
+com.lzh.prometheus.config.exceptionnotice.ExceptionNoticeConfig,\
+com.lzh.prometheus.config.exceptionnotice.ExceptionNoticeCommonTypeConfig,\
+com.lzh.prometheus.config.exceptionnotice.ExceptionNoticeDingdingSendingConfig,\
+com.lzh.prometheus.config.exceptionnotice.ExceptionNoticeEmailSendingConfig,\
+com.lzh.prometheus.config.exceptionnotice.ExceptionNoticeSendConfig,\
+com.lzh.prometheus.config.exceptionnotice.ExceptionNoticeWebListenConfig
+
